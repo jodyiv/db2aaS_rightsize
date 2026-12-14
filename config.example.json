@@ -1,0 +1,77 @@
+{
+  "repository": "rightsizing.db",
+  "instances": [
+    {
+      "name": "prod-orders",
+      "environment": "prod",
+      "plan": "enterprise",
+      "vcpu": 16,
+      "memory_gb": 64,
+      "hostname": "replace-with-host-1.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_PROD_ORDERS",
+      "password_env": "DB2_PASSWORD_PROD_ORDERS"
+    },
+    {
+      "name": "prod-dw",
+      "environment": "prod",
+      "plan": "enterprise",
+      "vcpu": 8,
+      "memory_gb": 32,
+      "hostname": "replace-with-host-2.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_PROD_DW",
+      "password_env": "DB2_PASSWORD_PROD_DW"
+    },
+    {
+      "name": "prod-crm",
+      "environment": "prod",
+      "plan": "standard",
+      "vcpu": 8,
+      "memory_gb": 32,
+      "hostname": "replace-with-host-3.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_PROD_CRM",
+      "password_env": "DB2_PASSWORD_PROD_CRM"
+    },
+    {
+      "name": "uat-app",
+      "environment": "uat",
+      "plan": "enterprise",
+      "vcpu": 4,
+      "memory_gb": 16,
+      "hostname": "replace-with-host-4.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_UAT_APP",
+      "password_env": "DB2_PASSWORD_UAT_APP"
+    },
+    {
+      "name": "dev-sandbox",
+      "environment": "dev",
+      "plan": "standard",
+      "vcpu": 4,
+      "memory_gb": 16,
+      "hostname": "replace-with-host-5.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_DEV_SANDBOX",
+      "password_env": "DB2_PASSWORD_DEV_SANDBOX"
+    },
+    {
+      "name": "new-reporting",
+      "environment": "prod",
+      "plan": "standard",
+      "vcpu": 2,
+      "memory_gb": 8,
+      "hostname": "replace-with-host-6.databases.appdomain.cloud",
+      "port": 50001,
+      "database": "BLUDB",
+      "user_env": "DB2_USER_NEW_REPORTING",
+      "password_env": "DB2_PASSWORD_NEW_REPORTING"
+    }
+  ]
+}
